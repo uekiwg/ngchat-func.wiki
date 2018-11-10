@@ -1,9 +1,12 @@
 [ngchat](https://github.com/uekiwg/ngchat/wiki) と連携するCloud Functions 
 
-* CLIを利用してプロジェクトを作成  
+* 環境構築 
+1. CLIを利用してプロジェクトを作成  
 `cd C:\wg\GitHub\ngchat-func`  
 `firebase init`  
   [functions] ※「ngchat-func」と入力  
+
+* 依存ライブラリインストール  
 `cd functions`  
 `npm install --save express`  
   
